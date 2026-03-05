@@ -1,31 +1,31 @@
-- **A** Add new task
-- **B** Back
-- **C**
-- **D**
-- **E**
-- **F** Fire someone
-- **G** General Store
-- **H** Hire someone
-- **I**
-- **J**
-- **K** Kick off the robbery
-- **L** Pick a Location
-- **M** Town Map
-- **N**
-- **O** Saloon
-- **P** Purchase item
-- **Q**
-- **R** Remove task
-- **S** Sell item
-- **T** Hotel
-- **U**
-- **V**
-- **W**
-- **X**
-- **Y**
-- **Z**
-- **Esc** Return
-- **Enter** Confirm
-- **ArrowUp** Move task up
-- **ArrowDown** Move task down
-- **?** Help
+- `A` Add new task
+- `B` Back
+- `C`
+- `D`
+- `E`
+- `F` Fire someone
+- `G` General Store
+- `H` Hire someone
+- `I`
+- `J`
+- `K` Kick off the robbery
+- `L` Pick a Location
+- `M` Town Map
+- `N`
+- `O` Saloon
+- `P` Purchase item
+- `Q`
+- `R` Remove task
+- `S` Sell item
+- `T` Hotel
+- `U`
+- `V`
+- `W`
+- `X`
+- `Y`
+- `Z`
+- `Esc` Return
+- `Enter` Confirm
+- `ArrowUp` Move task up
+- `ArrowDown` Move task down
+- `?` Help
